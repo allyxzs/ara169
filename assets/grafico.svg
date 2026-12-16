@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Quadro e carga da Equipe Farol">
+<defs><linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04222b"/><stop offset="0.55" stop-color="#06303a"/><stop offset="1" stop-color="#02161c"/></linearGradient><linearGradient id="barra" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="barra-alerta" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#9f1239"/><stop offset="1" stop-color="#fb7185"/></linearGradient></defs>
+<rect width="960" height="540" fill="url(#fundo)"/>
+<text x="48" y="58" font-family="Verdana, sans-serif" font-size="27" font-weight="bold" fill="#ecfeff">ARA 169 · Trabalho em Equipe</text>
+<text x="48" y="86" font-family="Verdana, sans-serif" font-size="14" fill="#67e8f9">Equipe Farol — referência 2026-12-16 · 11 cartões · 27% concluído · 2 atrasados</text>
+<rect x="32" y="112" width="520" height="372" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#22d3ee" stroke-opacity="0.35"/>
+<text x="48" y="146" font-family="Verdana, sans-serif" font-size="15" font-weight="bold" fill="#a5f3fc">CARTÕES POR COLUNA (linha = WIP)</text>
+<rect x="62" y="330" width="72" height="100" rx="12" fill="url(#barra)"/>
+<text x="98" y="318" text-anchor="middle" font-family="Verdana, sans-serif" font-size="24" font-weight="bold" fill="#ecfeff">2</text>
+<text x="98" y="456" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">A fazer</text>
+<line x1="54" y1="180" x2="142" y2="180" stroke="#facc15" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="146" y="184" font-family="Verdana, sans-serif" font-size="11" fill="#fde68a">5</text>
+<rect x="184" y="230" width="72" height="200" rx="12" fill="url(#barra-alerta)"/>
+<text x="220" y="218" text-anchor="middle" font-family="Verdana, sans-serif" font-size="24" font-weight="bold" fill="#ecfeff">4</text>
+<text x="220" y="456" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">Fazendo</text>
+<line x1="176" y1="280" x2="264" y2="280" stroke="#facc15" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="268" y="284" font-family="Verdana, sans-serif" font-size="11" fill="#fde68a">3</text>
+<rect x="306" y="330" width="72" height="100" rx="12" fill="url(#barra)"/>
+<text x="342" y="318" text-anchor="middle" font-family="Verdana, sans-serif" font-size="24" font-weight="bold" fill="#ecfeff">2</text>
+<text x="342" y="456" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">Revisão</text>
+<line x1="298" y1="330" x2="386" y2="330" stroke="#facc15" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="390" y="334" font-family="Verdana, sans-serif" font-size="11" fill="#fde68a">2</text>
+<rect x="428" y="280" width="72" height="150" rx="12" fill="url(#barra)"/>
+<text x="464" y="268" text-anchor="middle" font-family="Verdana, sans-serif" font-size="24" font-weight="bold" fill="#ecfeff">3</text>
+<text x="464" y="456" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">Concluído</text>
+<rect x="584" y="112" width="344" height="372" rx="22" fill="#ffffff" fill-opacity="0.05" stroke="#22d3ee" stroke-opacity="0.35"/>
+<text x="600" y="146" font-family="Verdana, sans-serif" font-size="15" font-weight="bold" fill="#a5f3fc">CARGA R+A POR PESSOA</text>
+<text x="600" y="192" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">Ana</text>
+<rect x="664" y="176" width="196" height="20" rx="10" fill="url(#barra-alerta)"/>
+<text x="868" y="192" font-family="Verdana, sans-serif" font-size="14" font-weight="bold" fill="#ecfeff">5</text>
+<text x="600" y="248" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">Bruno</text>
+<rect x="664" y="232" width="78" height="20" rx="10" fill="url(#barra)"/>
+<text x="750" y="248" font-family="Verdana, sans-serif" font-size="14" font-weight="bold" fill="#ecfeff">2</text>
+<text x="600" y="304" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">Carla</text>
+<rect x="664" y="288" width="39" height="20" rx="10" fill="url(#barra)"/>
+<text x="711" y="304" font-family="Verdana, sans-serif" font-size="14" font-weight="bold" fill="#ecfeff">1</text>
+<text x="600" y="360" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">Diego</text>
+<rect x="664" y="344" width="118" height="20" rx="10" fill="url(#barra)"/>
+<text x="790" y="360" font-family="Verdana, sans-serif" font-size="14" font-weight="bold" fill="#ecfeff">3</text>
+<text x="600" y="416" font-family="Verdana, sans-serif" font-size="13" fill="#cffafe">Elisa</text>
+<rect x="664" y="400" width="78" height="20" rx="10" fill="url(#barra)"/>
+<text x="750" y="416" font-family="Verdana, sans-serif" font-size="14" font-weight="bold" fill="#ecfeff">2</text>
+<line x1="782" y1="164" x2="782" y2="444" stroke="#facc15" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="782" y="468" text-anchor="middle" font-family="Verdana, sans-serif" font-size="11" fill="#fde68a">limite 3</text>
+<text x="48" y="518" font-family="Verdana, sans-serif" font-size="12" fill="#67e8f9">Gerado pelo próprio ara169 (comando grafico) — determinístico, sem rede, só nesta máquina.</text>
+</svg>
